@@ -6,6 +6,11 @@ defending itself for making its owner late.
 
 import os
 
+# Judge criteria: one funny line, max 160 chars, pillow defending itself.
+MAX_CHARS = 160
+MIN_CHARS = 40
+REQUIRED_TOKENS = ("Your Honor,", "drooled on me", "hostage, not the accomplice")
+
 ENTRY = (
     "Your Honor, I didn't keep him asleep — he drooled on me for eight "
     "hours straight. I was the hostage, not the accomplice."
